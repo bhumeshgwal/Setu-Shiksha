@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Setu Shiksha — Summary</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Your Lecture Summary</h1>
+
+    <div class="summary-box">
+      <div class="summary-header">
+        <h2>English</h2>
+        <button class="play-btn" id="playEnglish">▶ Listen</button>
+      </div>
+      <p id="englishText"></p>
+    </div>
+
+    <div class="summary-box">
+      <div class="summary-header">
+        <h2>हिंदी</h2>
+        <button class="play-btn" id="playHindi">▶ सुनें</button>
+      </div>
+      <p id="hindiText"></p>
+    </div>
+
+    <a href="/" class="back-link">← Convert another lecture</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/results.js') }}"></script>
+</body>
+</html>

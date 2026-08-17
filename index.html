@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Setu Shiksha</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Setu Shiksha</h1>
+    <p class="subtitle">Turn your lecture PDF into a bilingual summary — English + Hindi, with audio.</p>
+
+    <div class="upload-box">
+      <input type="file" id="pdfInput" accept="application/pdf">
+      <button id="uploadBtn">Convert Lecture</button>
+    </div>
+
+    <p id="statusText"></p>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+</body>
+</html>

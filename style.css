@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3 0%, #ffffff 40%, #cfe0f0 100%);
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 640px;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  padding: 40px 36px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+}
+
+h1 {
+  font-size: 2rem;
+  color: #1e293b;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+/* ---- Upload page ---- */
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px dashed rgba(100, 116, 139, 0.4);
+  border-radius: 14px;
+  padding: 28px;
+}
+
+input[type="file"] {
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#uploadBtn {
+  background: #1e293b;
+  color: #ffffff;
+}
+
+#uploadBtn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(30, 41, 59, 0.25);
+}
+
+#uploadBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#statusText {
+  margin-top: 16px;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+/* ---- Results page ---- */
+
+.summary-box {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+}
+
+.summary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.summary-header h2 {
+  font-size: 1.1rem;
+  color: #1e293b;
+}
+
+.play-btn {
+  background: rgba(30, 41, 59, 0.08);
+  color: #1e293b;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+}
+
+.play-btn:hover {
+  background: rgba(30, 41, 59, 0.15);
+}
+
+#englishText, #hindiText {
+  color: #334155;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  white-space: pre-line;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #1e293b;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
